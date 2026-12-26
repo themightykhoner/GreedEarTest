@@ -4,9 +4,9 @@ A listening test for a game in development. It takes about 20 to 25 minutes. Tha
 
 ## Download
 
-**[Download GreedEarTest.zip](https://github.com/themightykhoner/GreedEarTest/releases/latest/download/GreedEarTest.zip)** (about 225 MB, Windows only)
+**[Download GreedEarTest.zip](https://github.com/themightykhoner/GreedEarTest/releases/latest/download/GreedEarTest.zip)** (about 236 MB, Windows only)
 
-SHA-256: `1eb8f524b63be53852cf4a9acdf15774dbe8f2e2c080dfc1abe30d72a72a624a`
+SHA-256: `b941d8000e9c7948ccd623c6010a5d67e87bd68f3942ee52b87b8ebeec524de4`
 
 ## What you need
 
@@ -22,12 +22,15 @@ SHA-256: `1eb8f524b63be53852cf4a9acdf15774dbe8f2e2c080dfc1abe30d72a72a624a`
 4. Follow the screens:
    - a short welcome
    - a left/right headphone check with volume and mouse speed
-   - **learn the sounds**: play each armour (cloth, leather, plate) and each pace (creeping, walking, sprinting) as often as you like, then 3 quick checks that aren't scored
+   - **learn the sounds**: play plate, cloth and leather at each pace (creeping, walking, sprinting) as often as you like, then 3 quick checks that aren't scored
    - two practice clicks
    - 18 rounds of about half a minute each
    - a few optional questions
 
-In each round the screen stays dark and someone moves around you. Turn with the mouse to face the direction their footsteps come from and click. Only left and right count, not height. Then press 1, 2 or 3 for what they wore and how they moved.
+In each round the screen stays dark and someone moves around you. Turn with the mouse to face the direction their footsteps come from and click. Only left and right count, not height. Then answer two questions with the number keys:
+
+- **Were they wearing plate?** 1 plate, 2 not plate (cloth or leather). You don't need to tell cloth from leather.
+- **How were they moving?** 1 creeping, 2 walking, 3 sprinting.
 
 Clicking outside the window pauses the test until you press Space. Backspace finishes early, and your answers so far are kept.
 
@@ -46,6 +49,7 @@ Please send that file to whoever gave you the test, or press **Copy results** an
 
 ## Versions
 
+- **v3 (0.3.0):** one armour question, plate or not. Plate is heard half again as far, as in the game. The walker now always starts where you can hear them.
 - **v2 (0.2.0):** learn the sounds first, 18 evenly mixed rounds, direction scored left and right only, longer comments.
 - **v1 (0.1.0):** the first version, 16 rounds.
 
